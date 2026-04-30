@@ -15,6 +15,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { ALL_QUESTIONS, QUESTION_SETS, RESULTS_DATA, Question } from './constants';
+import { Analytics } from '@vercel/analytics/react';
 
 type Screen = 'home' | 'quiz' | 'result';
 type QuestionCount = 4 | 12 | 20;
@@ -253,6 +254,7 @@ export default function App() {
       <footer className="p-8 text-center text-[10px] tracking-widest text-white/20 uppercase serif">
         &copy; 2024 Prestige MBTI Analysis Tool
       </footer>
+      <Analytics />
     </div>
   );
 }
